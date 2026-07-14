@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { background: #f6f3ed; }
+body { margin: 0; color: #17252a; background: radial-gradient(circle at 90% 0%, #dceeea 0, transparent 28rem), #f6f3ed; }
+button, input, textarea { -webkit-tap-highlight-color: transparent; }
+input[type="date"], input[type="time"] { min-height: 52px; }
+@layer components {
+  .field { @apply w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-[16px] outline-none transition placeholder:text-slate-400 focus:border-brand focus:ring-4 focus:ring-brand/10; }
+  .label { @apply mb-2 block text-sm font-semibold text-slate-700; }
+  .card { @apply rounded-2xl border border-white/80 bg-white/90 p-4 shadow-soft sm:p-6; }
+  .btn { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-4 text-sm font-bold transition active:scale-[.98] disabled:cursor-not-allowed disabled:opacity-50; }
+}
